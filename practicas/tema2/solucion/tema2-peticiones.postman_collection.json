@@ -1,8 +1,8 @@
 {
   "info": {
     "_postman_id": "b1f2a7c0-2a2e-4c55-9d3e-7a0c2b2a0002",
-    "name": "Tema 2 - Peticiones",
-    "description": "Solución del Manual práctico del Tema 2: las ocho peticiones que se hacen a mano en Postman, con la dirección completa (sin entornos ni variables, que llegan en el Tema 3). Todavía no llevan pruebas automáticas.",
+    "name": "Tema 2 - Peticiones (solución)",
+    "description": "Solución del Manual Práctico del Tema 2: las ocho peticiones que se hacen a mano en Postman, con la dirección completa (sin entornos ni variables, que llegan en el Tema 3). Todavía no llevan pruebas automáticas.",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
   "item": [
@@ -68,7 +68,7 @@
             "booking"
           ]
         },
-        "description": "Crea una reserva propia con datos inventados. Responde 200 OK (error intencional; lo esperable sería 201 Created) y el bookingid: anótelo.",
+        "description": "Crea una reserva propia con datos inventados. Responde 200 OK (error intencional; lo esperable sería 201 Created) y el bookingid, que se usa en las peticiones 03, 05 y 06.",
         "body": {
           "mode": "raw",
           "raw": "{\n  \"firstname\": \"Ana\",\n  \"lastname\": \"Tester\",\n  \"totalprice\": 120,\n  \"depositpaid\": true,\n  \"bookingdates\": { \"checkin\": \"2026-12-01\", \"checkout\": \"2026-12-03\" },\n  \"additionalneeds\": \"Desayuno\"\n}",

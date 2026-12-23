@@ -4,7 +4,7 @@
 
 **Qué verifica usted antes de aceptar la respuesta:** Que la explicación coincide con lo que pasa al ejecutarla.
 
-## Prompt 1.1: explicar la prueba de humo
+## Prompt 1.1 (opcional): explicar la prueba de humo
 
 ```
 Actúa como un profesor de automatización de pruebas que explica a alguien que nunca ha programado.
@@ -22,4 +22,14 @@ test('la tienda de demostración abre y muestra el inicio de sesión', async ({ 
 
 **Comprobación:** cambie `'Swag Labs'` por otro texto, ejecute `npm run test:ui` y confirme que la prueba falla como dijo la IA. Luego déjela como estaba.
 
-*Fecha de verificación: [completar al producir el Tema 1].*
+## Prompt de rescate
+
+Es el que trae el Manual Práctico del Tema 1 para cuando un comando falla.
+
+```
+Explícame este error como a alguien que nunca ha programado,
+y dime qué puedo revisar primero:
+[pegue aquí el mensaje de error completo]
+```
+
+*Fecha de verificación: 28/11/2026 (prueba de humo ejecutada con `npm run test:ui`: 1 passed).*

@@ -2,3 +2,4 @@ node_modules/
 reportes/
 test-results/
 playwright-report/
+.DS_Store

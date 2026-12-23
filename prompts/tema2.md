@@ -17,7 +17,7 @@ Datos: [pegue aquí la respuesta de GET /booking/{su número}]
 Formato: tabla con campo, tipo y qué validar.
 ```
 
-**Comprobación:** compare la tabla con la respuesta real. ¿Cada campo que menciona la IA existe? ¿El tipo que dice coincide (por ejemplo, `totalprice` es número, no texto)? Si la IA inventó un campo o se equivocó en un tipo, anótelo.
+**Comprobación:** compare la tabla con la respuesta real. Cada campo que menciona la IA debe existir en la respuesta (son seis: `firstname`, `lastname`, `totalprice`, `depositpaid`, `bookingdates` y `additionalneeds`). `totalprice` es número, `depositpaid` es booleano y `bookingdates` es un objeto con `checkin` y `checkout`. Un campo inventado o un tipo equivocado se descarta.
 
 ## Prompt 2.2: segunda opinión sobre un código de estado
 

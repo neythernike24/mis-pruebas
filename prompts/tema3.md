@@ -2,11 +2,11 @@
 
 **Momento de IA:** Proponer casos de prueba y aserciones.
 
-**Qué verifica usted antes de aceptar la respuesta:** Filtrar los casos con los cuatro criterios y ejecutar cada aserción, rompiéndola a propósito.
+**Qué verifica usted antes de aceptar la respuesta:** Ejecutar cada aserción y romperla a propósito. Si sigue en verde, no verifica nada.
 
 Puede usar cualquier asistente gratuito (ChatGPT, Claude, Gemini o Copilot) o el Agent Mode de Postman.
 
-## Prompt 3.1: proponer casos de prueba
+## Prompt 3.1 (opcional): proponer casos de prueba
 
 ```
 Actúa como un tester con experiencia en APIs.
@@ -17,16 +17,7 @@ Datos: [pegue aquí una respuesta de GET /booking/{id}]
 Formato: tabla con caso, petición y resultado esperado.
 ```
 
-**Comprobación: el filtro.** Pase cada caso por los cuatro criterios del Tema 1 y anote si entra y por qué:
-
-| Criterio | Pregunta |
-| --- | --- |
-| Repetitivo | ¿Se ejecuta en cada regresión? |
-| Crítico | ¿Su falla afecta al negocio? |
-| Estable | ¿La funcionalidad cambia poco? |
-| Verificable | ¿El resultado es sí o no? |
-
-Los casos de rendimiento («mil peticiones por segundo») se anotan para otra especialización; los que no son verificables («la respuesta es clara») o no se ven desde la API, no entran.
+**Comprobación.** Antes de convertir un caso en prueba, envíe la petición en Postman y compare el resultado esperado de la tabla con la respuesta real. Si no coinciden, corrija el caso o descártelo.
 
 ## Prompt 3.2: proponer aserciones
 
@@ -55,4 +46,4 @@ y dime qué puedo revisar primero:
 
 Recuerde: lo que se pega es una respuesta de una API pública de práctica. Nunca pegue datos reales de su empresa.
 
-*Fecha de verificación: 24/11/2026 (colección de la solución ejecutada contra Restful-Booker con 11 aserciones en verde; ejemplo de la aserción que siempre pasa comprobado; prompts por probar en al menos dos asistentes).*
+*Fecha de verificación: 24/11/2026 (colección de la solución ejecutada contra Restful-Booker con 11 aserciones en verde; ejemplo de la aserción que siempre pasa comprobado; prompt 3.1 ajustado el 28/11/2026 al Manual Práctico; prompts por probar en al menos dos asistentes).*

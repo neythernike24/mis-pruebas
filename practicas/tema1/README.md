@@ -8,4 +8,4 @@ La práctica usa la prueba de ejemplo `ui/tests/humo.spec.js`, por eso `inicio/`
 
 `solucion/humo.spec.js`: copia de la prueba original, para restaurarla si se modificó por error.
 
-Los pasos están en el Manual Práctico del Tema 1.
+La práctica no se califica ni se entrega. Los pasos están en el Manual Práctico del Tema 1. Este repositorio se descomprime una sola vez y sirve para todo el curso.
