@@ -8,7 +8,10 @@
     "test:api": "newman run api/colecciones/restful-booker.postman_collection.json -e api/entornos/restful-booker.postman_environment.json -d api/datos/reservas.csv -r cli,htmlextra --reporter-htmlextra-export reportes/api/reporte-api.html",
     "test:ui": "playwright test",
     "test": "npm run test:api && npm run test:ui",
-    "reporte:ui": "playwright show-report reportes/ui"
+    "reporte:ui": "playwright show-report reportes/ui",
+    "caso:nueva": "playwright test -c practicas/tema8/caso.config.js --project=version-nueva",
+    "caso:corregida": "playwright test -c practicas/tema8/caso.config.js --project=version-corregida",
+    "reporte:caso": "playwright show-report reportes/caso"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",

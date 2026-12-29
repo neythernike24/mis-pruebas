@@ -1,6 +1,6 @@
-// Tema 7, Parte 3: prueba preparada para fallar por un problema de la PRUEBA.
-// Recreada a partir del Manual Práctico (el curso no trae este archivo):
-// busca el botón de la mochila con una dirección vieja; el botón sigue en pantalla.
+// Tema 7.3: prueba preparada para FALLAR por un problema de la PRUEBA.
+// Busca el botón de la mochila con su dirección vieja (la del Tema 6.1).
+// Cópiela a ui/tests/, haga push, lea el reporte y después bórrela de ui/tests/.
 const { test, expect } = require('@playwright/test');
 
 test('agregar la mochila con la dirección vieja del botón', async ({ page }) => {

@@ -1,6 +1,5 @@
-// Tema 6, Parte 1: la prueba del carrito con un localizador roto.
-// Recreado a partir del Manual Práctico (el zip del curso no trae este archivo):
-// simula que la tienda cambió la dirección del botón de la mochila.
+// Tema 6.1: la prueba del carrito del Tema 5 con la dirección VIEJA del botón de la mochila.
+// Simula que la tienda cambió el atributo del botón. Cópiela sobre ui/tests/carrito.spec.js.
 const { test, expect } = require('@playwright/test');
 
 test('agregar la mochila deja un producto en el carrito', async ({ page }) => {

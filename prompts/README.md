@@ -41,4 +41,5 @@ y dime qué puedo revisar primero:
 | `tema5.md` | Automatización de UI con Playwright | Generar una prueba y revisarla |
 | `tema6.md` | Page Object Model y pruebas híbridas | Reparar y reorganizar pruebas |
 | `tema7.md` | Integración continua y reporte de resultados | Analizar fallos y redactar el reporte |
-| `tema8.md` | Proyecto integrador guiado | Asistir en todo el proyecto |
+| `tema8.md` | Caso de estudio: ¿publicamos la versión nueva? | Resumir el fallo, revisar la recomendación y armar un plan de estudio |
+| `registro-uso-ia.md` | Todo el curso | Hoja personal y opcional para anotar qué corrigió y cómo lo verificó |

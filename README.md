@@ -33,10 +33,9 @@ Debe terminar con `1 passed`. Después, en Postman, envíe un GET a `https://res
 | `api/datos` | Archivos CSV para pruebas con datos | 4 |
 | `ui/tests` | Pruebas de Playwright | 5, 6, 7 |
 | `ui/pages` | Page Objects | 6 |
-| `practicas/temaN` | Archivos de inicio y solución de cada práctica; los pasos están en el Manual Práctico de cada tema | 1–8 |
-| `prompts` | Reglas de uso de la IA, plantilla de prompt y prompts de cada tema | 1–8 |
-| `proyecto-final` | Plantilla del registro de uso de IA | 8 |
-| `reportes` | Reportes HTML generados al ejecutar las pruebas | 4, 5, 7 |
+| `practicas/temaN` | Archivos de inicio y solución de cada práctica; los pasos están en el Manual Práctico de cada tema y, en el Tema 8, en su `README.md` | 1–8 |
+| `prompts` | Reglas de uso de la IA, plantilla de prompt, prompts de cada tema y registro personal de uso | 1–8 |
+| `reportes` | Reportes HTML generados al ejecutar las pruebas | 4, 5, 7, 8 |
 | `.github/workflows` | Ejecución automática en GitHub Actions | 7 |
 
 ## Comandos
@@ -47,7 +46,10 @@ Debe terminar con `1 passed`. Después, en Postman, envíe un GET a `https://res
 | `npm run test:api` | Ejecuta la colección de Postman con Newman, con los datos de `api/datos/reservas.csv`, y genera el reporte HTML |
 | `npm run test:ui` | Ejecuta las pruebas de Playwright |
 | `npm run reporte:ui` | Abre el reporte de Playwright en el navegador |
-| `npm test` | Ejecuta todo |
+| `npm test` | Ejecuta las pruebas de API y las de interfaz |
+| `npm run caso:nueva` | Tema 8: ejecuta las siete pruebas sobre la versión nueva de la tienda (se espera un fallo) |
+| `npm run caso:corregida` | Tema 8: ejecuta las mismas pruebas sobre la versión corregida |
+| `npm run reporte:caso` | Tema 8: abre el reporte del caso |
 
 ## Aplicaciones de práctica
 
